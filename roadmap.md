@@ -5,3 +5,7 @@
 - [x] Stack resume and project controls on phones using shared buttons.
 - [x] Verify phone, tablet, and desktop layouts and resume access.
 - [x] Confirm the portfolio appears and explain preview versus public availability.
+
+## OrderPilot project
+- [x] Add OrderPilot to Projects using the supplied architecture and safety design.
+- [x] Verify the new card on phones and desktops.
