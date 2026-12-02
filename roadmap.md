@@ -9,3 +9,7 @@
 ## OrderPilot project
 - [x] Add OrderPilot to Projects using the supplied architecture and safety design.
 - [x] Verify the new card on phones and desktops.
+
+## TableTalk project
+- [x] Add TableTalk using the supplied README, including architecture and demo limitations.
+- [x] Verify the new project card on phones and desktops.
